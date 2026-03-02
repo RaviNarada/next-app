@@ -1,0 +1,71 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.listItem {
+  margin-bottom: 15px;
+  padding: 10px;
+   border:solid 1px white;
+}
+
+.userInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.userName {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.userEmail {
+  font-size: 14px;
+  margin: 0 0 8px 0;
+}
+
+.userCompany {
+  font-size: 14px;
+  margin: 0;
+}
+
+.postsButton {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: black;
+  border: 1px solid #ccc;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.postsButton:hover {
+  background-color: #e0e0e0;
+  text-decoration: underline;
+}
+
+.link {
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+

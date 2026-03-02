@@ -1,0 +1,72 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.backButton {
+  padding: 8px 16px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.userHeader {
+  margin-bottom: 20px;
+}
+
+.userId {
+  font-size: 16px;
+  margin: 0 0 8px 0;
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.userEmail {
+  font-size: 14px;
+  margin: 0;
+}
+
+.postsSection {
+  margin-bottom: 20px;
+}
+
+.postsTitle {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+}
+
+.postsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.postItem {
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.postId {
+  font-size: 12px;
+  color: white;
+  margin: 0 0 5px 0;
+}
+
+.postTitle {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.postBody {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  color: #555;
+}
+
